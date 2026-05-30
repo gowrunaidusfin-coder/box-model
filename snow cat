@@ -1,0 +1,48 @@
+<html>
+
+<head>
+    <title>indangared animals</title>
+    <style>
+        body {
+            background-color: red;
+            font-family:arial, sans-serif;
+        }
+
+        .fact-file {
+            background-color: aqua;
+            
+            width:260px;
+           
+            padding:25px;
+            border:4px solid ;
+            margin:30px;
+        }
+
+        .animal-name {
+            color:purple;
+            font-size: 22px;
+        }
+
+        .detail {
+            color:orange;
+        }
+
+        .cool-fact {
+            color:blue;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fact-file">
+        <h2 class="animal-name">snow leopard</h2>
+        <p class="detail">type:big cat</p>
+        <p class="detail">lives in mountain range of central asia
+        </p>
+        <p class="detail">diet:deer,goats,wil sheep etc.</p>
+        <p class="cool-fact">cool fact:can leap up to 30 meters in 1 jump !</p>
+    </div>
+</body>
+
+</html>
